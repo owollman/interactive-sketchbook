@@ -1,7 +1,7 @@
 
 * {
-    margin: 5px;
-    padding: 2px;
+    margin: 0.3125em;
+    padding: 0.125em;
     box-sizing: border-box;
 }
 
@@ -9,40 +9,40 @@ body {
     font-family: "novantique-serif-display", sans-serif;
     color: #1c3116;
     background-color: #8baa90;
-    margin: 5px;
-    padding:2px;
+    margin: 0.3125em;
+    padding:0.125em;
     min-height:100vh;
     width: 100%;
 }
 
 h1 {font-family: "green-fairy-full-combo", sans-serif;
     text-align: right;
-    font-size: 60px;
+    font-size: 3.75em;
     font-style: oblique;
     border: dotted black;
     background-color:#6c7b3b7e;
-    padding: 0px 15px;
+    padding: 0em 0.9375em;
 }
 h2 {
     font-family: "green-fairy-full-combo", sans-serif;
     text-align: right;
-    font-size: 32px;
+    font-size: 2em;
     background-color: #7e9677;
 }
 
 h3{
    font-family: "green-fairy-full-combo", sans-serif;
     text-align: right;
-    font-size: 18px;
+    font-size: 1.125em;
     background-color: #7e9677;
 }
 p {
     font-family: "novantique-serif-display",    sans-serif;
-    line-height: 36px;
+    line-height: 2em;
     color: #26241C;
     background-color: #8baa90;
-text-indent: 12px;
-font-size: 20px
+text-indent: 0.9375em;
+font-size: 1.25em
 ;}
 img {
     width:50% ;
@@ -50,19 +50,19 @@ img {
 nav {
     font-family: "novantique-serif-display", sans-serif;
     text-align: left;
-    font-size: 10px;
+    font-size: 0.7em;
     border: solid #26241c47;
-    padding: 5px;
+    padding: 0.3125em;
 }
 a{
-    font-size: 15px;
+    font-size: 0.9375em;
 background-color: #768d5a;
 color:#1c3116;
 text-decoration: none;
 text-align: center;
 display: block;
 border: solid #1c3116 ;
-padding: 0px 100px;
+padding: 0em 6.25em;
 }
 a:hover {
     color: #b7e2a1;
@@ -79,30 +79,30 @@ hr{
     color: #32372e;
     border: none;
     border-bottom: groove #32372e;
-    height: 0.5px;
+    height: 0.03125em;
 }
 #content{
     display: flex;
     flex-direction: row;
     flex-wrap: nowrap;
     justify-content: space-between;
-    margin: 2px;
+    margin: 0.125em;
     width: 
 }
 #text{
     display: flex;
     flex-direction: column;
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
     justify-content:space-evenly;
-    margin: 2px;
+    margin: 0.125em;
     width: 70%;
 }
 #image{
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     flex-wrap: nowrap;
     justify-content: space-between;
-    margin: 2px;
+    margin: 0.125em;
 }
 
 #navigate{
@@ -110,8 +110,53 @@ hr{
     flex-direction: column;
     flex-wrap: wrap;
     justify-content: space-between;
-    margin: 2px;
+    margin: 0.125em;
     width: 30%;
+}
+@media screen and (max-width:850px){
+  *{
+    font-size:90%;
+  }
+  #content{
+    flex-direction: column-reverse;
+  }
+  a{
+    display: flex;
+    flex-direction: row;
+  }
+  #navigate{
+    width: 100%;
+  }
+  #text{
+    width: 100%;
+  }
+}
+@media screen and (min-width:1400px){
+    #text{
+        width: 50%;
+    }
+    nav{
+        font-size: 1em;
+        width: 80%;
+        display: inline-block;
+        flex-direction: column;
+        justify-content: center;
+    }
+    a{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    #navigate  {
+        flex-direction: row;
+        width: 70%;
+        justify-content: center;
+        
+    }
+    #image{
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
 }
 
 

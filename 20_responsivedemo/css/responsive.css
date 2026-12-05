@@ -9,11 +9,7 @@ img{
   width:100%;
 }
 body {
-
-  height: 47.5em;
-  min-height: 100%;
-  width: 80em;
-  min-width: 100%;
+  min-height: 100vh;
   background-color: lightblue;
   margin: 1em;
  }
