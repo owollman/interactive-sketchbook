@@ -5,16 +5,16 @@
     box-sizing: border-box;
 }
 
-
 body {
     font-family: "novantique-serif-display", sans-serif;
-    color: #26241C;
-    background-color: #8baa90;
-    
-}
-body{
     color: #1c3116;
+    background-color: #8baa90;
+    margin: 5px;
+    padding:2px;
+    min-height:100vh;
+    width: 100%;
 }
+
 h1 {font-family: "green-fairy-full-combo", sans-serif;
     text-align: right;
     font-size: 60px;
@@ -72,6 +72,8 @@ a:hover {
 
 html{
     background-color: #32372e;
+
+
 }
 hr{
     color: #32372e;
@@ -85,12 +87,13 @@ hr{
     flex-wrap: nowrap;
     justify-content: space-between;
     margin: 2px;
+    width: 
 }
 #text{
     display: flex;
     flex-direction: column;
     flex-wrap: nowrap;
-    justify-content: space-between;
+    justify-content:space-evenly;
     margin: 2px;
     width: 70%;
 }
@@ -105,7 +108,7 @@ hr{
 #navigate{
     display: flex;
     flex-direction: column;
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
     justify-content: space-between;
     margin: 2px;
     width: 30%;
