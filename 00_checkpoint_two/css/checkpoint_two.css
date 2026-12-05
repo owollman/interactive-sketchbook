@@ -77,6 +77,10 @@ ul{
     line-height: 2;
     
 }
+li::marker{
+    font-size: 0.6rem;
+
+}
 #content{
 display: flex;
     flex-direction: column;
