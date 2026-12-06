@@ -7,9 +7,6 @@ for now, you can leave these alone */
     box-sizing: border-box;
 }
 
-/* Css is how we add all things style, below there are two simple styles added
-go ahead and play with these, can you get the colors to change? What do you notice?
- */
 body {
     font-family: "novantique-serif-display", sans-serif;
     color: #26241C;
@@ -106,4 +103,18 @@ nav {
     width: 30%;
     border: double #ccde9a;
     border-width: 15px;
+}
+@media screen and (max-width:850px){
+    #content{
+        flex-direction: column;
+    }
+    #one{
+        width:100%;
+    }
+    #two{
+        width: 100%;
+    }
+    #three{
+        width: 100%;
+    }
 }
